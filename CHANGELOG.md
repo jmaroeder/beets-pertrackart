@@ -2,6 +2,10 @@
 
 <!-- version list -->
 
+## v0.1.1 (2026-12-14)
+
+* Adds PyPI keywords (`beets`, `beets-plugin`) for discoverability
+
 ## v0.1.0 (2026-12-14)
 
 ### Features

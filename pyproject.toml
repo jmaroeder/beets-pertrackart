@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "beets-pertrackart"
-version = "0.1.0"
+version = "0.1.1"
 description = "Beets plugin that strips embedded artwork shared by every track of an album"
+keywords = ["beets", "beets-plugin"]
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
