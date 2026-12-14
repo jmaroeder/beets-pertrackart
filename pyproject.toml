@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beets-pertrackart"
+version = "0.1.0"
+description = "Beets plugin that strips embedded artwork shared by every track of an album"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["beets>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/jmaroeder/beets-pertrackart"
+Issues = "https://github.com/jmaroeder/beets-pertrackart/issues"
+
+[tool.setuptools.packages.find]
+include = ["beetsplug*"]
+namespaces = true
+
+[tool.semantic_release]
+allow_zero_version = true
+version_toml = ["pyproject.toml:project.version"]

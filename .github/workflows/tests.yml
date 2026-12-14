@@ -1,0 +1,20 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.11", "3.14"]
+    container: python:${{ matrix.python }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: install
+        run: pip install --disable-pip-version-check -e '.[test]'
+      - name: pytest
+        run: pytest -q
